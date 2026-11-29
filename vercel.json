@@ -27,6 +27,10 @@
       "source": "/Build/2022beijing.wasm",
       "headers": [
         {
+          "key": "Content-Encoding",
+          "value": "br"
+        },
+        {
           "key": "Content-Type",
           "value": "application/wasm"
         }
