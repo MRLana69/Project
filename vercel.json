@@ -2,7 +2,7 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "headers": [
     {
-      "source": "/Build/2022beijing.data.br",
+      "source": "/Build/2022beijing.data",
       "headers": [
         {
           "key": "Content-Encoding",
@@ -15,7 +15,7 @@
       ]
     },
     {
-      "source": "/Build/2022beijing.framework.js.br",
+      "source": "/Build/2022beijing.framework.js",
       "headers": [
         {
           "key": "Content-Encoding",
@@ -28,7 +28,7 @@
       ]
     },
     {
-      "source": "/Build/2022beijing.wasm.br",
+      "source": "/Build/2022beijing.wasm",
       "headers": [
         {
           "key": "Content-Encoding",
